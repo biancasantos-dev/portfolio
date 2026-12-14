@@ -1,0 +1,8 @@
+# Portfólio Bianca Santos — https://biancasantos.dev.br
+# Crawl policy and Content Signals for search engines and AI agents
+
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+Sitemap: https://biancasantos.dev.br/sitemap.xml

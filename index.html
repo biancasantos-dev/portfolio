@@ -6,6 +6,10 @@
     <title>Bianca Santos | Portfólio &bull; Developer & UX/UI Designer</title>
     <meta name="description" content="Portfólio de Bianca Santos: Engenharia de Software, Desenvolvimento Web e UI/UX Design. Projetos modernos com foco em experiência do usuário.">
     <link rel="canonical" href="https://biancasantos.dev.br/">
+    <link rel="alternate" type="text/markdown" href="https://biancasantos.dev.br/content/markdown/index.md" title="Versão Markdown">
+    <link rel="describedby" type="text/plain" href="https://biancasantos.dev.br/llms.txt" title="LLMs.txt">
+    <link rel="service-desc" type="application/json" href="https://biancasantos.dev.br/.well-known/mcp/server-card.json" title="MCP Server Card">
+    <link rel="sitemap" type="application/xml" href="https://biancasantos.dev.br/sitemap.xml">
 
     <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
     <meta property="og:type" content="website">
@@ -23,9 +27,238 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,700;1,9..144,900&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Dados estruturados JSON-LD (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://biancasantos.dev.br/#organization",
+          "name": "Bianca Santos — Engenharia de Software & UX/UI Design",
+          "alternateName": "Bianca Santos Portfolio & Studio",
+          "url": "https://biancasantos.dev.br/",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://biancasantos.dev.br/#logo",
+            "url": "https://biancasantos.dev.br/assets/ILUSTRA-PERFIL.svg",
+            "contentUrl": "https://biancasantos.dev.br/assets/ILUSTRA-PERFIL.svg",
+            "caption": "Bianca Santos — Software Engineer & UX/UI Designer"
+          },
+          "image": "https://biancasantos.dev.br/assets/ILUSTRA-PERFIL.svg",
+          "description": "Serviços profissionais e portfólio de Engenharia de Software, Desenvolvimento Web Full Stack, Branding e UI/UX Design por Bianca Santos em Salvador, BA.",
+          "email": "biancasantos.dev@email.com",
+          "founder": {
+            "@id": "https://biancasantos.dev.br/#person"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Salvador",
+            "addressRegion": "BA",
+            "addressCountry": "BR"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Brasil"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "biancasantos.dev@email.com",
+            "url": "https://biancasantos.dev.br/pages/contact.html",
+            "availableLanguage": ["Portuguese", "pt-BR"]
+          },
+          "sameAs": [
+            "https://github.com/biancasantos-dev",
+            "https://www.linkedin.com/in/bianca-santos-408825123/"
+          ],
+          "knowsAbout": [
+            "Engenharia de Software",
+            "Desenvolvimento Web",
+            "UX/UI Design",
+            "Design Systems",
+            "Branding e Identidade Visual",
+            "HTML5 Semântico",
+            "CSS3",
+            "JavaScript",
+            "Java"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://biancasantos.dev.br/#person",
+          "name": "Bianca Santos",
+          "jobTitle": "Software Engineer & UX/UI Designer",
+          "description": "Graduada em Design, pós-graduada em UX/UI e graduanda em Engenharia de Software pela UCSAL. Desenvolve interfaces digitais acessíveis, fluidas e visualmente marcantes.",
+          "url": "https://biancasantos.dev.br/",
+          "image": "https://biancasantos.dev.br/assets/ILUSTRA-PERFIL.svg",
+          "email": "biancasantos.dev@email.com",
+          "worksFor": {
+            "@id": "https://biancasantos.dev.br/#organization"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Salvador",
+            "addressRegion": "BA",
+            "addressCountry": "BR"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidade Católica do Salvador (UCSAL)",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Salvador",
+              "addressRegion": "BA",
+              "addressCountry": "BR"
+            }
+          },
+          "knowsAbout": [
+            "UX/UI Design",
+            "Java & POO",
+            "JavaScript Moderno",
+            "Branding & Identidade",
+            "HTML5 Semântico",
+            "CSS3 & Responsividade",
+            "Design System",
+            "Mobile First",
+            "Git & GitHub"
+          ],
+          "sameAs": [
+            "https://github.com/biancasantos-dev",
+            "https://www.linkedin.com/in/bianca-santos-408825123/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://biancasantos.dev.br/#website",
+          "url": "https://biancasantos.dev.br/",
+          "name": "Bianca Santos | Portfólio • Developer & UX/UI Designer",
+          "description": "Portfólio de Bianca Santos: Engenharia de Software, Desenvolvimento Web e UI/UX Design.",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://biancasantos.dev.br/#organization"
+          },
+          "author": {
+            "@id": "https://biancasantos.dev.br/#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://biancasantos.dev.br/#webpage",
+          "url": "https://biancasantos.dev.br/",
+          "name": "Bianca Santos | Portfólio • Developer & UX/UI Designer",
+          "description": "Portfólio de Bianca Santos: Engenharia de Software, Desenvolvimento Web e UI/UX Design. Projetos modernos com foco em experiência do usuário.",
+          "inLanguage": "pt-BR",
+          "dateModified": "2026-12-14",
+          "isPartOf": {
+            "@id": "https://biancasantos.dev.br/#website"
+          },
+          "about": {
+            "@id": "https://biancasantos.dev.br/#organization"
+          },
+          "mainEntity": {
+            "@id": "https://biancasantos.dev.br/#person"
+          },
+          "breadcrumb": {
+            "@id": "https://biancasantos.dev.br/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://biancasantos.dev.br/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://biancasantos.dev.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Sobre",
+              "item": "https://biancasantos.dev.br/pages/about.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Contato",
+              "item": "https://biancasantos.dev.br/pages/contact.html"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://biancasantos.dev.br/#services",
+          "name": "Desenvolvimento Web, UX/UI Design & Branding",
+          "provider": {
+            "@id": "https://biancasantos.dev.br/#organization"
+          },
+          "serviceType": [
+            "Desenvolvimento Web Full Stack",
+            "Design de UI/UX & Prototipagem",
+            "Branding & Identidade Visual",
+            "Manutenção e Otimização Web"
+          ],
+          "areaServed": {
+            "@type": "Country",
+            "name": "Brasil"
+          },
+          "url": "https://biancasantos.dev.br/pages/contact.html"
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://biancasantos.dev.br/#projects",
+          "name": "Projetos em Destaque — Bianca Santos",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Olivia Uviplais | Site Oficial",
+                "description": "Desenvolvimento e identidade visual completa + WebSite. Projeto Real, desenvolvido para autora best seller da Amazon.",
+                "url": "https://www.oliviauviplais.com.br/",
+                "creator": { "@id": "https://biancasantos.dev.br/#person" },
+                "keywords": "HTML, CSS, JavaScript, Branding, Web Design"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Cuida+",
+                "description": "Plataforma de monitoramento preventivo e assistência para idosos. Projeto Acadêmico desenvolvido na UCSAL.",
+                "codeRepository": "https://github.com/biancasantos-dev/cuida-mais",
+                "programmingLanguage": ["HTML", "CSS", "JavaScript"],
+                "author": { "@id": "https://biancasantos.dev.br/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Portfólio Web",
+                "description": "Portfólio profissional com HTML5 semântico, CSS3 moderno, JavaScript ES6+, dados estruturados JSON-LD e suporte a WebMCP/MCP.",
+                "codeRepository": "https://github.com/biancasantos-dev/portfolio",
+                "url": "https://biancasantos.dev.br/",
+                "programmingLanguage": ["HTML", "CSS", "JavaScript"],
+                "author": { "@id": "https://biancasantos.dev.br/#person" }
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
+    <!-- Barra de progresso de leitura neo-brutalista -->
+    <div class="barra-progresso-leitura" id="barraProgressoLeitura" aria-hidden="true"></div>
 
     <!-- Elementos  -->
     <div class="fundo-doodles" aria-hidden="true">
@@ -42,9 +275,9 @@
             
             <!-- Barra com selos -->
             <div class="hero-meta-topo">
-                <p class="tag-status-disponivel" role="status" aria-label="Status atual: Portfólio em construção">
-                    <span class="dot-online dot-laranja" aria-hidden="true"></span>
-                    Portfólio em construção
+                <p class="tag-status-disponivel" role="status" aria-label="Status atual: Disponível para projetos e oportunidades">
+                    <span class="dot-online dot-verde" aria-hidden="true"></span>
+                    Disponível para projetos &amp; oportunidades
                 </p>
                 <address class="tag-localizacao">
                     <img src="assets/icones/pin.svg" class="icone-inline" alt="" aria-hidden="true">
@@ -86,13 +319,15 @@
                 </div>
             </div>
 
-            <!-- Subtítulo de boas-vindas com pílulas de foco em lista semântica -->
-            <ul class="hero-badges-foco" aria-label="Áreas de especialidade">
-                <li class="pill-foco pill-foco-azul">Desenvolvimento Web</li>
-                <li class="pill-foco pill-foco-rosa">Branding &amp; Identidade</li>
-                <li class="pill-foco pill-foco-verde">UI/UX Design</li>
-                <li class="pill-foco pill-foco-amarelo">Engenharia de Software</li>
-            </ul>
+            <!-- Menu principal usando as pílulas pastéis do cabeçalho -->
+            <nav aria-label="Navegação principal">
+                <ul class="hero-badges-foco">
+                    <li><a href="pages/about.html" class="pill-foco pill-foco-azul">Sobre</a></li>
+                    <li><a href="#habilidades" class="pill-foco pill-foco-rosa">Habilidades</a></li>
+                    <li><a href="#projetos-destaque" class="pill-foco pill-foco-verde">Projetos</a></li>
+                    <li><a href="pages/contact.html" class="pill-foco pill-foco-amarelo">Contato</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
@@ -256,8 +491,8 @@
             <!-- Mini cartões de destaque com dl, dt, dd -->
             <dl class="stats-grid" aria-label="Destaques acadêmicos e práticos">
                 <div class="stat-box stat-amarelo">
-                    <dt class="stat-numero">+X</dt>
-                    <dd class="stat-legenda">Projetos Acadêmicos &amp; Práticos</dd>
+                    <dt class="stat-numero" id="statProjetosNumero" data-target="5">+5</dt>
+                    <dd class="stat-legenda">Projetos Públicos &amp; Autorais</dd>
                 </div>
                 <div class="stat-box stat-lilas">
                     <dt class="stat-numero">UCSAL</dt>
@@ -272,14 +507,24 @@
 
         <!-- Seção Projetos em destaque (carregados dinamicamente via fetch + projetos.json) -->
         <section id="projetos-destaque" class="card card-projetos" aria-labelledby="titulo-projetos">
-            <header class="secao-cabecalho">
-                <p class="cabecalho-etiqueta">
-                    <img src="assets/icones/brilho.svg" class="icone-etiqueta-svg" alt="" aria-hidden="true">
-                    Portfólio de Trabalhos
-                </p>
-                <h2 id="titulo-projetos">Projetos em Destaque</h2>
-                <p class="secao-subtitulo">Lista carregada dinamicamente a partir de projetos.json</p>
+            <header class="secao-cabecalho secao-cabecalho-projetos">
+                <div>
+                    <p class="cabecalho-etiqueta">
+                        <img src="assets/icones/brilho.svg" class="icone-etiqueta-svg" alt="" aria-hidden="true">
+                        Portfólio de Trabalhos
+                    </p>
+                    <h2 id="titulo-projetos">Projetos em Destaque</h2>
+                    <p class="secao-subtitulo">Soluções reais, acadêmicas e autorais integradas ao GitHub</p>
+                </div>
             </header>
+
+            <!-- Barra de filtros interativos por categoria -->
+            <div id="filtrosProjetos" class="filtros-projetos" role="toolbar" aria-label="Filtrar projetos por área">
+                <button type="button" class="filtro-pill ativo" data-filtro="todos" aria-pressed="true">Todos</button>
+                <button type="button" class="filtro-pill" data-filtro="web" aria-pressed="false">Web &amp; Branding</button>
+                <button type="button" class="filtro-pill" data-filtro="ux" aria-pressed="false">UX &amp; EdTech</button>
+                <button type="button" class="filtro-pill" data-filtro="java" aria-pressed="false">Java &amp; Full Stack</button>
+            </div>
 
             <!-- Preenchido em tempo de execução pelo script.js -->
             <div id="projetosDestaqueGrid" class="projetos-grid" aria-live="polite">
@@ -309,8 +554,8 @@
                 <p class="secao-subtitulo">Tem uma ideia de projeto ou oportunidade? Envie sua mensagem!</p>
             </header>
 
-            <!-- Formulário de contato, validado em script.js -->
-            <form id="formContato" action="/contato" method="post" novalidate>
+            <!-- Formulário de contato, validado em script.js e exposto via WebMCP declarativo -->
+            <form id="formContato" action="/contato" method="post" toolname="enviar_mensagem_contato" tooldescription="Envia uma solicitação de contato comercial, orçamento de projeto ou oportunidade profissional para Bianca Santos (Engenharia de Software e UX/UI Design)." novalidate>
 
                 <fieldset class="bloco-formulario">
                     <legend>Informações Pessoais</legend>
@@ -318,14 +563,14 @@
                     <div class="form-grid-duas-colunas">
                         <div class="form-grupo">
                             <label for="nome">Nome completo: <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr></label>
-                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required aria-required="true" aria-describedby="erroNome" autocomplete="name">
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required aria-required="true" aria-describedby="erroNome" autocomplete="name" toolparamdescription="Nome completo do remetente (mínimo de 3 caracteres).">
                             <!-- Mensagem de erro -->
                             <small id="erroNome" class="mensagem-erro" aria-live="polite"></small>
                         </div>
 
                         <div class="form-grupo">
                             <label for="email">E-mail: <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr></label>
-                            <input type="email" id="email" name="email" placeholder="exemplo@email.com" required aria-required="true" aria-describedby="erroEmail" autocomplete="email">
+                            <input type="email" id="email" name="email" placeholder="exemplo@email.com" required aria-required="true" aria-describedby="erroEmail" autocomplete="email" toolparamdescription="Endereço de e-mail válido para resposta.">
                             <!-- Mensagem de erro -->
                             <small id="erroEmail" class="mensagem-erro" aria-live="polite"></small>
                         </div>
@@ -334,12 +579,12 @@
                     <div class="form-grid-duas-colunas">
                         <div class="form-grupo">
                             <label for="telefone">Telefone / WhatsApp:</label>
-                            <input type="tel" id="telefone" name="telefone" placeholder="(71) 99999-9999" autocomplete="tel">
+                            <input type="tel" id="telefone" name="telefone" placeholder="(71) 99999-9999" autocomplete="tel" toolparamdescription="Telefone ou WhatsApp opcional com DDD.">
                         </div>
 
                         <div class="form-grupo">
                             <label for="linkedin">Perfil do LinkedIn:</label>
-                            <input type="url" id="linkedin" name="linkedin" placeholder="https://www.linkedin.com/in/seu-perfil" autocomplete="url">
+                            <input type="url" id="linkedin" name="linkedin" placeholder="https://www.linkedin.com/in/seu-perfil" autocomplete="url" toolparamdescription="URL opcional do perfil no LinkedIn.">
                         </div>
                     </div>
                 </fieldset>
@@ -350,7 +595,7 @@
                     <div class="form-grid-duas-colunas">
                         <div class="form-grupo">
                             <label for="servico">Qual serviço você procura?</label>
-                            <select id="servico" name="servico">
+                            <select id="servico" name="servico" toolparamdescription="Tipo de serviço procurado: dev-web, sistemas-personalizados, consultoria ou manutencao-suporte.">
                                 <option value="" disabled selected>Selecione um serviço...</option>
                                 <option value="dev-web">Desenvolvimento Web Full Stack</option>
                                 <option value="sistemas-personalizados">Design de UI/UX &amp; Prototipagem</option>
@@ -361,7 +606,7 @@
 
                         <div class="form-grupo">
                             <label for="assunto">Assunto principal:</label>
-                            <select id="assunto" name="assunto">
+                            <select id="assunto" name="assunto" toolparamdescription="Assunto principal: orcamento, parceria, duvidas ou outro.">
                                 <option value="" disabled selected>Selecione o assunto...</option>
                                 <option value="orcamento">Orçamento de Novo Projeto</option>
                                 <option value="parceria">Oportunidade Profissional / Vaga</option>
@@ -372,8 +617,11 @@
                     </div>
 
                     <div class="form-grupo">
-                        <label for="mensagem">Sua mensagem: <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr></label>
-                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva brevemente sua mensagem (mínimo de 10 caracteres úteis)..." required aria-required="true" aria-describedby="erroMensagem"></textarea>
+                        <div class="label-linha-topo">
+                            <label for="mensagem">Sua mensagem: <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr></label>
+                            <span id="contadorMensagem" class="contador-caracteres" aria-live="polite">0 / mín. 10</span>
+                        </div>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva brevemente sua mensagem (mínimo de 10 caracteres úteis)..." required aria-required="true" aria-describedby="erroMensagem" toolparamdescription="Descrição detalhada da solicitação, projeto ou oportunidade (mínimo de 10 caracteres)."></textarea>
                         <!-- Mensagem de erro -->
                         <small id="erroMensagem" class="mensagem-erro" aria-live="polite"></small>
                     </div>
@@ -402,8 +650,8 @@
 
                     <div class="form-grupo checkbox-grupo">
                         <label class="checkbox-label" for="aceite">
-                            <input type="checkbox" id="aceite" name="aceite" required aria-required="true" aria-describedby="erroAceite">
-                            Aceito receber o retorno do contato conforme os dados fornecidos. <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr>
+                            <input type="checkbox" id="aceite" name="aceite" required aria-required="true" aria-describedby="erroAceite" toolparamdescription="Confirmação de concordância com os Termos de Uso e Política de Privacidade.">
+                            <span class="checkbox-texto">Aceito receber o retorno do contato conforme os <a href="pages/terms.html">Termos de Uso</a> e a <a href="pages/privacy.html">Política de Privacidade</a>. <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr></span>
                         </label>
                         <!-- Mensagem de erro -->
                         <small id="erroAceite" class="mensagem-erro" aria-live="polite"></small>
@@ -430,6 +678,13 @@
                 <span class="footer-sep" aria-hidden="true">&bull;</span>
                 Bianca Santos &bull; Engenharia de Software &amp; UX/UI Design
             </p>
+            <nav class="footer-nav-institucional" aria-label="Páginas institucionais e legais">
+                <a href="pages/about.html" class="footer-nav-link">Sobre</a>
+                <a href="pages/contact.html" class="footer-nav-link">Contato</a>
+                <a href="pages/terms.html" class="footer-nav-link">Termos de Uso</a>
+                <a href="pages/privacy.html" class="footer-nav-link">Política de Privacidade</a>
+                <a href="llms.txt" class="footer-nav-link">llms.txt</a>
+            </nav>
             <nav class="footer-links" aria-label="Redes sociais e repositórios">
                 <a href="https://github.com/biancasantos-dev" target="_blank" rel="noopener noreferrer" class="footer-link">
                     <svg width="15" height="15" viewBox="0 0 512 499.368" fill="currentColor" class="icone-inline" aria-hidden="true">
@@ -448,6 +703,6 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 </html>

@@ -1,0 +1,70 @@
+# ======================================================================
+# Agent Readiness & Web Configuration — biancasantos.dev.br
+# Compatible with Hostinger (LiteSpeed Enterprise) & Apache 2.4+
+# ======================================================================
+
+DirectoryIndex index.html
+
+<IfModule mod_mime.c>
+    AddType "text/markdown; charset=UTF-8" .md
+    AddType "text/plain; charset=UTF-8" .txt
+    AddType "application/json; charset=UTF-8" .json
+    AddType "application/xml; charset=UTF-8" .xml
+</IfModule>
+
+<IfModule mod_headers.c>
+    # Ensure CDN and caches differentiate HTML vs Markdown representations
+    Header append Vary "Accept"
+
+    # RFC 8288 Link headers advertising agent-readable resources
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </content/markdown/index.md>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+
+    <FilesMatch "\.md$">
+        Header set Content-Type "text/markdown; charset=UTF-8"
+        Header set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+
+    <FilesMatch "^llms(-full)?\.txt$">
+        Header set Content-Type "text/plain; charset=UTF-8"
+        Header set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+
+    <FilesMatch "^(server-card|projetos)\.json$">
+        Header set Content-Type "application/json; charset=UTF-8"
+        Header set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # MCP Streamable HTTP endpoint
+    RewriteRule ^mcp/?$ api/mcp.php [L,QSA]
+
+    # Backward-compatible root aliases for moved data/docs
+    RewriteRule ^projetos\.json$ data/projetos.json [L]
+    RewriteRule ^llms-full\.txt$ content/markdown/llms-full.txt [L]
+
+    # Markdown Content Negotiation (Accept: text/markdown)
+    RewriteCond %{HTTP:Accept} text/markdown [NC]
+    RewriteRule ^(index\.html)?$ content/markdown/index.md [L]
+
+    RewriteCond %{HTTP:Accept} text/markdown [NC]
+    RewriteRule ^(pages/)?(about|sobre)(\.html)?/?$ content/markdown/about.md [L]
+
+    RewriteCond %{HTTP:Accept} text/markdown [NC]
+    RewriteRule ^(pages/)?(contact|contato)(\.html)?/?$ content/markdown/contact.md [L]
+
+    RewriteCond %{HTTP:Accept} text/markdown [NC]
+    RewriteRule ^(pages/)?(terms|termos)(\.html)?/?$ content/markdown/terms.md [L]
+
+    RewriteCond %{HTTP:Accept} text/markdown [NC]
+    RewriteRule ^(pages/)?(privacy|privacidade)(\.html)?/?$ content/markdown/privacy.md [L]
+
+    # Friendly & legacy URL aliases for HTML pages
+    RewriteRule ^(about|sobre)(\.html)?/?$ pages/about.html [L]
+    RewriteRule ^(contact|contato)(\.html)?/?$ pages/contact.html [L]
+    RewriteRule ^(terms|termos)(\.html)?/?$ pages/terms.html [L]
+    RewriteRule ^(privacy|privacidade)(\.html)?/?$ pages/privacy.html [L]
+</IfModule>

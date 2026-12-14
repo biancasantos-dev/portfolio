@@ -1,0 +1,66 @@
+# Bianca Santos — Engenharia de Software & UX/UI Design (Documentação Completa)
+
+> Portfólio oficial de Bianca Santos (`https://biancasantos.dev.br/`), profissional de Engenharia de Software, Desenvolvimento Web e UX/UI Design sediada em Salvador, Bahia, Brasil.
+
+## 1. Quem é Bianca Santos
+
+Bianca Santos atua na interseção entre Engenharia de Software e Design de Interfaces. É graduada em Design, pós-graduada em UX/UI Design e graduanda no Bacharelado em Engenharia de Software pela Universidade Católica do Salvador (UCSAL).
+
+Sua abordagem combina arquitetura front-end limpa, semântica estrutural e acessibilidade digital (WCAG) com direção de arte autoral, Design Systems escaláveis e pesquisa de experiência do usuário.
+
+### Formação Acadêmica
+- **Bacharelado em Engenharia de Software** — Universidade Católica do Salvador (UCSAL), Salvador, BA (em andamento)
+- **Pós-Graduação em UX/UI Design** — Concluída
+- **Bacharelado em Design** — Concluído
+
+### Competências & Tecnologias
+- **Engenharia & Desenvolvimento:** HTML5 Semântico, CSS3 Moderno (Grid, Flexbox, Custom Properties, Mobile First), JavaScript ES6+ (Fetch API, DOM, WebMCP), Java & Programação Orientada a Objetos (POO), Git & GitHub.
+- **Design & Produto:** UX/UI Design, Design Systems, UX Research, Prototipagem no Figma, Branding & Identidade Visual, Acessibilidade Web.
+
+## 2. Serviços Oferecidos
+
+1. **Desenvolvimento Web Full Stack (`dev-web`)**
+   Criação de sites institucionais, landing pages, portfólios e aplicações web responsivas, performáticas e otimizadas para SEO e agentes de IA.
+2. **Design de UI/UX & Prototipagem (`sistemas-personalizados`)**
+   Pesquisa com usuários, arquitetura de informação, wireframes, Design Systems e protótipos interativos de alta fidelidade.
+3. **Branding & Identidade Visual (`consultoria`)**
+   Concepção de marca, paleta cromática, tipografia e diretrizes visuais para produtos digitais e negócios.
+4. **Manutenção e Otimização Web (`manutencao-suporte`)**
+   Refatoração de front-end, melhorias de acessibilidade (WCAG), performance, dados estruturados (JSON-LD) e prontidão para agentes.
+
+## 3. Projetos em Destaque
+
+### Olivia Uviplais | Site Oficial
+- **Categoria:** Branding & Web (Projeto Comercial em Produção)
+- **Tecnologias:** HTML, CSS, JavaScript
+- **Descrição:** Desenvolvimento e identidade visual completa + website institucional para autora best-seller da Amazon.
+- **URL:** https://www.oliviauviplais.com.br/
+
+### Cuida+
+- **Categoria:** Tech & UX (Projeto Acadêmico — UCSAL)
+- **Tecnologias:** HTML, CSS, JavaScript
+- **Descrição:** Plataforma de monitoramento preventivo e assistência voltada à saúde, autonomia e cuidado de pessoas idosas.
+- **Repositório:** https://github.com/biancasantos-dev/cuida-mais
+
+### Portfólio Web (`biancasantos.dev.br`)
+- **Categoria:** Frontend & Design
+- **Tecnologias:** HTML5 Semântico, CSS3, JavaScript ES6+, JSON-LD, WebMCP, MCP
+- **Descrição:** Plataforma autoral com estética editorial/neo-brutalista, carregamento dinâmico de projetos via `projetos.json`, validação client-side acessível e suporte nativo a protocolos para agentes de IA.
+- **Repositório:** https://github.com/biancasantos-dev/portfolio
+
+## 4. Integração com Agentes (WebMCP & MCP)
+
+- **Negociação de Conteúdo Markdown:** Requisições HTTP com cabeçalho `Accept: text/markdown` recebem automaticamente versões enxutas em Markdown (`text/markdown; charset=UTF-8`).
+- **WebMCP (In-Browser):** Ao carregar a página, `navigator.modelContext.registerTool()` registra ferramentas (`listar_projetos`, `obter_perfil_profissional`, `preencher_contato`) e o formulário de contato expõe atributos declarativos `toolname` e `tooldescription`.
+- **MCP Server Card (SEP-1649):** Disponível em `https://biancasantos.dev.br/.well-known/mcp/server-card.json`, apontando para o endpoint Streamable HTTP `https://biancasantos.dev.br/mcp`.
+
+## 5. Contato e Informações Legais
+
+- **E-mail:** biancasantos.dev@email.com
+- **Localização:** Salvador, Bahia, Brasil
+- **GitHub:** https://github.com/biancasantos-dev
+- **LinkedIn:** https://www.linkedin.com/in/bianca-santos-408825123/
+- **Página Sobre:** https://biancasantos.dev.br/about.html
+- **Página de Contato:** https://biancasantos.dev.br/contact.html
+- **Termos de Uso:** https://biancasantos.dev.br/terms.html
+- **Política de Privacidade (LGPD):** https://biancasantos.dev.br/privacy.html

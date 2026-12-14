@@ -64,7 +64,7 @@ O projeto é construído integralmente em tecnologias nativas da web (HTML5, CSS
 ## Funcionalidades e Características Técnicas
 
 - **Carregamento Dinâmico e Assíncrono (Fetch API + JSON):**
-  A lista de projetos em destaque é carregada dinamicamente a partir do arquivo `projetos.json` usando `fetch()`, com tratamento de estados de carregamento, fallback para falhas de rede/imagens e montagem programática de cards com logos, tags técnicas e botões de ação.
+  A lista de projetos em destaque é carregada dinamicamente a partir do arquivo `data/projetos.json` usando `fetch()`, com filtros interativos por categoria, tratamento de estados de carregamento, fallback para falhas de rede/imagens e montagem programática de cards.
 - **Validação de Formulário em Tempo Real:**
   Mecanismo client-side desenvolvido em JavaScript puro para validação instantânea dos campos (nome, e-mail, mensagem e termos de aceite), com retorno visual acessível, sanitização de dados e tratamento de erros sem recarregamento da página.
 - **Acessibilidade e Usabilidade:**
@@ -73,8 +73,8 @@ O projeto é construído integralmente em tecnologias nativas da web (HTML5, CSS
   Composição visual estruturada em fontes modernas (_Fraunces_, _Outfit_ e _Plus Jakarta Sans_), elementos vetoriais em SVG otimizados e layout modular.
 - **Totalmente Responsivo:**
   Adaptação fluida para dispositivos móveis, tablets e monitores de alta resolução.
-- **Otimização de SEO e Compartilhamento Social:**
-  Metadados configurados com URLs canônicas e Open Graph / Twitter Cards para prévias ricas em aplicativos de mensagens e redes sociais (WhatsApp, LinkedIn, Twitter/X).
+- **Otimização de SEO, Compartilhamento Social e Agent-Readiness:**
+  Metadados configurados com URLs canônicas, Open Graph / Twitter Cards, dados estruturados JSON-LD (Schema.org), `robots.txt` com `Content-Signal`, `sitemap.xml`, `llms.txt`, negociação de conteúdo `Accept: text/markdown`, ferramentas WebMCP no navegador e MCP Server Card (SEP-1649).
 
 ---
 
@@ -84,21 +84,35 @@ O projeto é construído integralmente em tecnologias nativas da web (HTML5, CSS
 
 - **Tipo:** Projeto comercial / produção.
 - **Contexto:** Desenvolvimento de website e concepção de identidade de marca completa para autora best-seller da Amazon.
-- **Stack:** HTML5, CSS3, Branding e Web Design.
+- **Stack:** HTML5, CSS3, JavaScript, Branding e Web Design.
 - **Acesso:** [oliviauviplais.com.br](https://www.oliviauviplais.com.br/)
 
-### 2. Cuida+ — Plataforma Preventiva de Saúde e Cuidados
+### 2. OportUni — Radar de Oportunidades Acadêmicas
+
+- **Tipo:** Projeto acadêmico Full Stack (UCSAL).
+- **Contexto:** Sistema centralizado para publicação, descoberta e gestão de oportunidades acadêmicas e científicas (IC, monitorias, extensão e estágios).
+- **Stack:** Java 21 LTS, PostgreSQL, API REST e CSS3.
+- **Acesso:** [Repositório GitHub](https://github.com/biancasantos-dev/Radar-de-oportunidades)
+
+### 3. adapt.IA — Plataforma Educacional Adaptativa (HACKTUDO 2026)
+
+- **Tipo:** Projeto de Hackathon (HACKTUDO 2026).
+- **Contexto:** Plataforma que transforma conteúdos de aulas em trilhas de aprendizagem personalizadas conforme o perfil de cada estudante.
+- **Stack:** JavaScript, HTML5, CSS3 e UX Research.
+- **Acesso:** [Repositório GitHub](https://github.com/biancasantos-dev/AdaptAI_Hacktudo)
+
+### 4. Cuida+ — Plataforma Preventiva de Saúde e Cuidados
 
 - **Tipo:** Projeto acadêmico (Universidade Católica do Salvador - UCSAL).
 - **Contexto:** Solução de suporte e monitoramento para promoção de saúde, autonomia e assistência a pessoas idosas.
-- **Stack:** JavaScript, UX Research, Design Inclusivo e Acessibilidade.
+- **Stack:** HTML5, CSS3, JavaScript, UX Research e Design Inclusivo.
 - **Acesso:** [Repositório GitHub](https://github.com/biancasantos-dev/cuida-mais)
 
-### 3. Portfólio Web — Engenharia Front-end &amp; Design Editorial
+### 5. Portfólio Web — Engenharia Front-end &amp; Design Editorial
 
 - **Tipo:** Projeto prático e acadêmico (UCSAL).
-- **Contexto:** Plataforma pessoal desenvolvida para consolidação de práticas avançadas de programação web: carregamento assíncrono de dados, validação de formulários client-side e design autoral.
-- **Stack:** HTML5 Semântico, CSS3 Moderno, JavaScript ES6+ (Fetch API, DOM) e SEO.
+- **Contexto:** Plataforma pessoal desenvolvida para consolidação de práticas avançadas de programação web: carregamento assíncrono de dados, validação de formulários client-side, prontidão para agentes de IA e design autoral.
+- **Stack:** HTML5 Semântico, CSS3 Moderno, JavaScript ES6+ (Fetch API, DOM, WebMCP) e SEO.
 - **Acesso:** [biancasantos.dev.br](https://biancasantos.dev.br) | [Repositório GitHub](https://github.com/biancasantos-dev/portfolio)
 
 ---
@@ -107,15 +121,40 @@ O projeto é construído integralmente em tecnologias nativas da web (HTML5, CSS
 
 ```text
 portfolio/
+├── .well-known/
+│   └── mcp/
+│       └── server-card.json      # Descoberta do servidor MCP (SEP-1649)
+├── api/
+│   └── mcp.php                   # Endpoint Streamable HTTP do servidor MCP (/mcp)
 ├── assets/
-│   ├── icones/               # Elementos gráficos e ícones em vetor SVG
-│   ├── logos-projetos/       # Identidades visuais dos projetos integrados
-│   └── ILUSTRA-PERFIL.svg    # Vetor de identificação visual
-├── index.html                # Estrutura e semântica do documento
-├── style.css                 # Folha de estilos, tokens e responsividade
-├── script.js                 # Lógica de validações e comportamento interativo
-├── projetos.json             # Base de dados estruturada dos projetos (carregamento assíncrono)
-└── README.md                 # Documentação técnica do projeto
+│   ├── css/
+│   │   └── style.css             # Folha de estilos global, tokens e animações
+│   ├── icones/                   # Elementos gráficos e ícones vetoriais SVG
+│   ├── js/
+│   │   └── script.js             # Filtros, validações, animações e WebMCP
+│   ├── logos-projetos/           # Identidades visuais dos projetos integrados
+│   └── ILUSTRA-PERFIL.svg        # Ilustração vetorial de identificação visual
+├── content/
+│   └── markdown/                 # Representações leves em Markdown (Accept: text/markdown)
+│       ├── index.md
+│       ├── about.md
+│       ├── contact.md
+│       ├── terms.md
+│       ├── privacy.md
+│       └── llms-full.txt
+├── data/
+│   └── projetos.json             # Base estruturada dos projetos em destaque
+├── pages/                        # Páginas institucionais e legais
+│   ├── about.html
+│   ├── contact.html
+│   ├── terms.html
+│   └── privacy.html
+├── .htaccess                     # Negociação Markdown, cabeçalhos Link e rotas limpas
+├── index.html                    # Página principal do portfólio
+├── llms.txt                      # Índice resumido para agentes e LLMs
+├── robots.txt                    # Política de rastreamento e Content Signals
+├── sitemap.xml                   # Mapa XML das páginas públicas
+└── README.md                     # Documentação técnica do projeto
 ```
 
 ---

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "name": "biancasantos-portfolio-mcp",
+  "version": "1.0.0",
+  "protocolVersion": "2025-11-25",
+  "description": "Servidor MCP do portfólio de Bianca Santos (Engenharia de Software, Desenvolvimento Web & UX/UI Design). Permite consultar projetos em destaque, perfil acadêmico e profissional, serviços oferecidos e canais de contato.",
+  "url": "https://biancasantos.dev.br/mcp",
+  "endpoint": "https://biancasantos.dev.br/mcp",
+  "documentationUrl": "https://biancasantos.dev.br/llms.txt",
+  "iconUrl": "https://biancasantos.dev.br/assets/ILUSTRA-PERFIL.svg",
+  "serverInfo": {
+    "name": "biancasantos-portfolio-mcp",
+    "title": "Bianca Santos — Portfólio MCP Server",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp",
+    "url": "https://biancasantos.dev.br/mcp"
+  },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "listar_projetos",
+      "description": "Lista os projetos de Engenharia de Software, Desenvolvimento Web e UX/UI Design do portfólio de Bianca Santos, com filtro opcional por termo.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "filtro": {
+            "type": "string",
+            "description": "Termo opcional para filtrar projetos por título, categoria ou tecnologia."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "obter_perfil_profissional",
+      "description": "Retorna dados estruturados sobre Bianca Santos: formação acadêmica, competências técnicas, serviços oferecidos e canais de contato.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://biancasantos.dev.br/llms.txt",
+      "name": "Resumo do Portfólio (llms.txt)",
+      "description": "Visão geral concisa em Markdown do portfólio de Bianca Santos.",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://biancasantos.dev.br/data/projetos.json",
+      "name": "Catálogo de Projetos (JSON)",
+      "description": "Lista estruturada dos projetos em destaque.",
+      "mimeType": "application/json"
+    }
+  ]
+}

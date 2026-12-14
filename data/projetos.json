@@ -1,0 +1,62 @@
+[
+  {
+    "titulo": "Olivia Uviplais | Site Oficial",
+    "descricao": "Desenvolvimento web e identidade visual completa para autora best-seller da Amazon. Projeto comercial em produção com direção de arte editorial.",
+    "tecnologia": "HTML5, CSS3, JavaScript, Branding",
+    "categoria": "Branding & Web",
+    "grupo": "web",
+    "imagem": "assets/logos-projetos/LOGO-OLIVIA-VERMELHA.svg",
+    "alt": "Logo Olivia Uviplais",
+    "classeVitrine": "vitrine-olivia",
+    "link": "https://www.oliviauviplais.com.br/",
+    "textoBotao": "Acessar site oficial"
+  },
+  {
+    "titulo": "OportUni | Radar Acadêmico",
+    "descricao": "Sistema centralizado para publicação, descoberta e gestão de oportunidades acadêmicas e científicas (IC, monitorias, extensão e estágios) na UCSAL.",
+    "tecnologia": "Java 21, PostgreSQL, API REST, CSS3",
+    "categoria": "Full Stack & API",
+    "grupo": "java",
+    "imagem": "assets/logos-projetos/LOGO-OPORTUNI.svg",
+    "alt": "Logo OportUni Radar de Oportunidades",
+    "classeVitrine": "vitrine-oportuni",
+    "link": "https://github.com/biancasantos-dev/Radar-de-oportunidades",
+    "textoBotao": "Ver repositório no GitHub"
+  },
+  {
+    "titulo": "adapt.IA | HACKTUDO 2026",
+    "descricao": "Plataforma educacional adaptativa criada para o HACKTUDO 2026 que transforma aulas em trilhas interativas personalizadas para estudantes e professores.",
+    "tecnologia": "JavaScript, HTML5, CSS3, UX Research",
+    "categoria": "EdTech & UX/UI",
+    "grupo": "ux",
+    "imagem": "assets/logos-projetos/LOGO-ADAPTIA.svg",
+    "alt": "Logo adapt.IA HACKTUDO 2026",
+    "classeVitrine": "vitrine-adaptia",
+    "link": "https://github.com/biancasantos-dev/AdaptAI_Hacktudo",
+    "textoBotao": "Ver projeto no GitHub"
+  },
+  {
+    "titulo": "Cuida+",
+    "descricao": "Plataforma preventiva de monitoramento, autonomia e assistência para pessoas idosas, com foco em design inclusivo e acessibilidade na UCSAL.",
+    "tecnologia": "HTML5, CSS3, JavaScript, UX Inclusivo",
+    "categoria": "Tech & UX",
+    "grupo": "ux",
+    "imagem": "assets/logos-projetos/LOGO-CUIDA.svg",
+    "alt": "Logo Cuida+",
+    "classeVitrine": "vitrine-cuida",
+    "link": "https://github.com/biancasantos-dev/cuida-mais",
+    "textoBotao": "Ver repositório no GitHub"
+  },
+  {
+    "titulo": "Portfólio Web",
+    "descricao": "Este portfólio autoral com estética editorial neo-brutalista, dados estruturados JSON-LD, negociação Markdown e ferramentas WebMCP/MCP.",
+    "tecnologia": "HTML5, CSS3, JavaScript, WebMCP",
+    "categoria": "Frontend & Design",
+    "grupo": "web",
+    "imagem": "assets/logos-projetos/LOGO-PORTFOLIO.svg",
+    "alt": "Logo Portfólio Bianca Santos",
+    "classeVitrine": "vitrine-portfolio",
+    "link": "https://github.com/biancasantos-dev/portfolio",
+    "textoBotao": "Ver código no GitHub"
+  }
+]

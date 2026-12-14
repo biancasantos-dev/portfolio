@@ -1,0 +1,38 @@
+# Bianca Santos — Engenharia de Software & UX/UI Design
+
+> Portfólio oficial e serviços profissionais de Bianca Santos: Desenvolvedora de Software e UX/UI Designer em Salvador, Bahia, Brasil. Graduada em Design, pós-graduada em UX/UI e graduanda em Engenharia de Software pela Universidade Católica do Salvador (UCSAL).
+
+Bianca Santos projeta e desenvolve interfaces digitais acessíveis, responsivas e orientadas à experiência do usuário, unindo engenharia de software (HTML5 Semântico, CSS3 Moderno, JavaScript ES6+, Java/POO, Git) com direção de arte, Design Systems e Branding.
+
+- **Localização:** Salvador, BA, Brasil
+- **E-mail profissional:** biancasantos.dev@email.com
+- **Serviços:** Desenvolvimento Web Full Stack, Design de UI/UX & Prototipagem, Branding & Identidade Visual, Manutenção e Otimização Web
+
+## Páginas Principais
+
+- [Página Inicial — Portfólio](https://biancasantos.dev.br/): Apresentação completa, competências técnicas, projetos em destaque e formulário de contato.
+- [Sobre Bianca Santos](https://biancasantos.dev.br/pages/about.html): Trajetória acadêmica e profissional, metodologia de trabalho e áreas de especialidade.
+- [Contato Comercial e Profissional](https://biancasantos.dev.br/pages/contact.html): Canais diretos de contato, serviços disponíveis e formulário para orçamentos ou oportunidades.
+- [Termos de Uso](https://biancasantos.dev.br/pages/terms.html): Condições de uso do site, propriedade intelectual e direitos autorais dos projetos exibidos.
+- [Política de Privacidade](https://biancasantos.dev.br/pages/privacy.html): Tratamento de dados pessoais do formulário de contato em conformidade com a LGPD (Lei nº 13.709/2018).
+
+## Projetos em Destaque
+
+- [Olivia Uviplais | Site Oficial](https://www.oliviauviplais.com.br/): Desenvolvimento web e identidade visual completa para autora best-seller da Amazon (Branding & Web — HTML5, CSS3, JavaScript).
+- [OportUni | Radar Acadêmico](https://github.com/biancasantos-dev/Radar-de-oportunidades): Sistema centralizado para publicação, descoberta e gestão de oportunidades acadêmicas e científicas na UCSAL (Full Stack & API — Java 21, PostgreSQL, API REST).
+- [adapt.IA | HACKTUDO 2026](https://github.com/biancasantos-dev/AdaptAI_Hacktudo): Plataforma educacional adaptativa criada para o HACKTUDO 2026 com trilhas personalizadas de aprendizagem (EdTech & UX/UI — JavaScript, HTML5, CSS3, UX Research).
+- [Cuida+](https://github.com/biancasantos-dev/cuida-mais): Plataforma acadêmica (UCSAL) de monitoramento preventivo e assistência para pessoas idosas (Tech & UX — HTML5, CSS3, JavaScript).
+- [Portfólio Web](https://github.com/biancasantos-dev/portfolio): Código-fonte deste portfólio editorial/neo-brutalista com carregamento assíncrono via Fetch API, WebMCP e dados estruturados.
+
+## Recursos para Agentes & Dados Estruturados
+
+- [Documentação Completa para LLMs (llms-full.txt)](https://biancasantos.dev.br/content/markdown/llms-full.txt): Conteúdo expandido em Markdown com detalhes completos de perfil, serviços, projetos e políticas.
+- [Versão Markdown da Página Inicial](https://biancasantos.dev.br/content/markdown/index.md): Representação leve em Markdown (também servida via negociação `Accept: text/markdown`).
+- [Catálogo de Projetos (JSON)](https://biancasantos.dev.br/data/projetos.json): Lista estruturada em JSON dos projetos em destaque.
+- [MCP Server Card (SEP-1649)](https://biancasantos.dev.br/.well-known/mcp/server-card.json): Metadados de descoberta do servidor Model Context Protocol em `https://biancasantos.dev.br/mcp`.
+- [Sitemap XML](https://biancasantos.dev.br/sitemap.xml): Mapa completo das páginas públicas indexáveis.
+
+## Perfis Externos
+
+- [GitHub — @biancasantos-dev](https://github.com/biancasantos-dev): Repositórios públicos e projetos de código aberto.
+- [LinkedIn — Bianca Santos](https://www.linkedin.com/in/bianca-santos-408825123/): Perfil profissional e histórico de carreira.
