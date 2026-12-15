@@ -11,7 +11,7 @@
     <link rel="service-desc" type="application/json" href="https://biancasantos.dev.br/.well-known/mcp/server-card.json" title="MCP Server Card">
     <link rel="sitemap" type="application/xml" href="https://biancasantos.dev.br/sitemap.xml">
 
-    <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://biancasantos.dev.br/">
     <meta property="og:title" content="Bianca Santos | Software Engineer & Designer">
@@ -29,7 +29,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,700;1,9..144,900&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
 
-    <!-- Dados estruturados JSON-LD (Schema.org) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -257,10 +256,8 @@
     </script>
 </head>
 <body>
-    <!-- Barra de progresso de leitura neo-brutalista -->
     <div class="barra-progresso-leitura" id="barraProgressoLeitura" aria-hidden="true"></div>
 
-    <!-- Elementos  -->
     <div class="fundo-doodles" aria-hidden="true">
         <img src="assets/icones/brilho.svg" class="doodle doodle-sparkle-1" alt="">
         <img src="assets/icones/brilho.svg" class="doodle doodle-sparkle-2" alt="">
@@ -269,23 +266,22 @@
         <img src="assets/icones/brilho.svg" class="doodle doodle-sparkle-3" alt="">
     </div>
 
-    <!-- hero -->
     <header class="hero-header">
         <div class="container hero-container">
-            
-            <!-- Barra com selos -->
             <div class="hero-meta-topo">
                 <p class="tag-status-disponivel" role="status" aria-label="Status atual: Disponível para projetos e oportunidades">
                     <span class="dot-online dot-verde" aria-hidden="true"></span>
                     Disponível para projetos &amp; oportunidades
                 </p>
                 <address class="tag-localizacao">
-                    <img src="assets/icones/pin.svg" class="icone-inline" alt="" aria-hidden="true">
+                    <svg class="icone-inline icone-localizacao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
                     Salvador, BA &bull; Brasil
                 </address>
             </div>
 
-            <!-- Balões decorativos em lista semântica -->
             <ul class="baloes-flutuantes" aria-hidden="true">
                 <li class="balao balao-rosa">web-design</li>
                 <li class="balao balao-verde">graphic design</li>
@@ -294,7 +290,6 @@
                 <li class="balao balao-amarelo">ux research</li>
             </ul>
 
-            <!-- Bloco do título principal -->
             <div class="hero-bloco-titulo">
                 <p class="hero-subtitulo-nome">Bianca Santos &bull; Designer &amp; Dev</p>
                 <div class="hero-titulo-wrapper">
@@ -302,8 +297,7 @@
                         <span class="titulo-linha-1">Port-</span>
                         <span class="titulo-linha-2">folio</span>
                     </h1>
-                    
-                    <!-- Selo em formato de estrela "2026 Edition" -->
+
                     <div class="selo-starburst" title="Edição 2026" aria-label="Edição 2026">
                         <svg class="starburst-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                             <polygon points="60,2 73,20 95,14 96,36 116,46 104,65 116,84 96,94 95,116 73,110 60,128 47,110 25,116 24,94 4,84 16,65 4,46 24,36 25,14 47,20" fill="#ccff00"/>
@@ -314,12 +308,10 @@
                         </p>
                     </div>
 
-                    <!-- Badge com o cargo -->
                     <p class="badge-cargo-hero">Full Stack &amp; UX/UI</p>
                 </div>
             </div>
 
-            <!-- Menu principal usando as pílulas pastéis do cabeçalho -->
             <nav aria-label="Navegação principal">
                 <ul class="hero-badges-foco">
                     <li><a href="pages/about.html" class="pill-foco pill-foco-azul">Sobre</a></li>
@@ -332,65 +324,64 @@
     </header>
 
     <main class="container main-content">
-
-        <!-- Seção Sobre Mim -->
         <section id="sobre-mim" class="card card-sobre" aria-labelledby="titulo-sobre">
-            <!-- fitinha decorativa -->
             <div class="washi-tape" aria-hidden="true"></div>
 
             <div class="sobre-grid">
-                <!-- Coluna esquerda: Artigo de apresentação -->
                 <article class="sobre-texto">
                     <header class="saudacao-wrapper">
                         <h2 id="titulo-sobre" class="ola-colorido" aria-label="Olá! Apresentação">
                             <span class="letra-o" aria-hidden="true">O</span><span class="letra-l" aria-hidden="true">l</span><span class="letra-a" aria-hidden="true">á</span><span class="letra-excl" aria-hidden="true">!</span>
                             <span class="sr-only">Olá! Conheça minha trajetória</span>
                         </h2>
-                        <!-- Ondulado decorativo -->
                         <svg class="onda-decorativa" viewBox="0 0 110 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                             <path d="M2 8C14 2 20 14 32 8C44 2 50 14 62 8C74 2 80 14 92 8C100 4 104 7 108 8" stroke="#f97316" stroke-width="3.5" stroke-linecap="round"/>
                         </svg>
                     </header>
 
                     <h3 class="sobre-subtitulo">Quem está por trás do código e do design?</h3>
-                    
+
                     <p class="sobre-paragrafo-destaque">
                         Sou <strong>Bianca Santos</strong> — graduada em <strong>Design</strong>, pós-graduada em <strong>UX/UI</strong> e graduanda em <strong>Engenharia de Software (UCSAL)</strong>.
                     </p>
                     <p class="sobre-paragrafo">
                         Acredito que interfaces digitais devem ser inteligentes, fluidas e visualmente marcantes. Uno a solidez da lógica de programação à sensibilidade estética para construir experiências acessíveis que facilitam a vida das pessoas e deixam uma impressão memorável.
                     </p>
-                    
-                    <!-- Links para LinkedIn e GitHub -->
+
                     <nav class="busca-pills-grupo" aria-label="Perfis profissionais externos">
                         <a href="https://www.linkedin.com/in/bianca-santos-408825123/" target="_blank" rel="noopener noreferrer" class="linkedin-search-pill" title="Visitar LinkedIn de Bianca Santos">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <circle cx="11" cy="11" r="8"></circle>
-                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect width="4" height="12" x="2" y="9"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
                             </svg>
-                            Linkedin
-                            <img src="assets/icones/seta-diagonal.svg" class="icone-link-svg search-arrow" alt="" aria-hidden="true">
+                            LinkedIn
+                            <svg class="icone-link-svg search-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17L17 7"></path>
+                                <path d="M7 7h10v10"></path>
+                            </svg>
                         </a>
 
                         <a href="https://github.com/biancasantos-dev" target="_blank" rel="noopener noreferrer" class="github-search-pill" title="Visitar GitHub de Bianca Santos">
-                            <svg width="18" height="18" viewBox="0 0 512 499.368" fill="currentColor" class="icone-github-svg" aria-hidden="true">
-                                <path fill-rule="nonzero" d="M256.003 0C114.555 0 0 114.555 0 256.003c0 113.286 73.28 208.961 175.038 242.865 12.796 2.247 17.586-5.433 17.586-12.153 0-6.077-.309-26.225-.309-47.686-64.313 11.844-80.941-15.674-86.058-30.055-2.896-7.37-15.359-30.1-26.269-36.177-8.948-4.808-21.752-16.652-.31-16.961 20.168-.309 34.574 18.564 39.382 26.244 23.038 38.732 59.839 27.828 74.555 21.101 2.227-16.627 8.947-27.828 16.318-34.239-56.968-6.386-116.467-28.471-116.467-126.399 0-27.827 9.907-50.866 26.225-68.787-2.562-6.41-11.51-32.655 2.562-67.853 0 0 21.436-6.72 70.409 26.244 20.483-5.767 42.227-8.638 63.998-8.638 21.751 0 43.52 2.896 63.997 8.638 48.973-33.279 70.39-26.244 70.39-26.244 14.09 35.192 5.117 61.443 2.562 67.853 16.318 17.921 26.244 40.625 26.244 68.787 0 98.237-59.84 119.988-116.801 126.399 9.282 8.014 17.277 23.373 17.277 47.371 0 34.238-.309 61.751-.309 70.389 0 6.721 4.808 14.735 17.586 12.179C438.739 464.964 512 368.955 512 256.003 512 114.555 397.445 0 256.003 0z"/>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="icone-github-svg" aria-hidden="true">
+                                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                                <path d="M9 18c-4.51 2-5-2-7-2"></path>
                             </svg>
                             GitHub
-                            <img src="assets/icones/seta-diagonal.svg" class="icone-link-svg search-arrow" alt="" aria-hidden="true">
+                            <svg class="icone-link-svg search-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17L17 7"></path>
+                                <path d="M7 7h10v10"></path>
+                            </svg>
                         </a>
                     </nav>
                 </article>
 
-                <!-- Coluna direita: Painel de perfil -->
                 <aside class="perfil-card-wrapper" aria-label="Cartão de apresentação">
-                    <!-- Clipe decorativo no topo do card -->
                     <div class="clip-papel" aria-hidden="true">
                         <img src="assets/icones/clip.svg" class="icone-clip-svg" alt="" aria-hidden="true">
                     </div>
 
                     <div class="perfil-card">
-                        <!-- Avatar com figure e alt descritivo -->
                         <figure class="avatar-circulo-azul-container">
                             <div class="avatar-circulo-azul">
                                 <img src="assets/ILUSTRA-PERFIL.svg" alt="Ilustração do perfil de Bianca Santos">
@@ -405,29 +396,50 @@
                             <address class="perfil-contato">
                                 <ul class="perfil-detalhes">
                                     <li class="detalhe-linha">
-                                        <img src="assets/icones/pin.svg" class="icone-inline" alt="" aria-hidden="true">
+                                        <span class="detalhe-icone-chip" aria-hidden="true">
+                                            <svg class="icone-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                                <circle cx="12" cy="10" r="3"></circle>
+                                            </svg>
+                                        </span>
                                         Salvador, Bahia
                                     </li>
                                     <li class="detalhe-linha">
-                                        <img src="assets/icones/graduacao.svg" class="icone-inline" alt="" aria-hidden="true">
+                                        <span class="detalhe-icone-chip" aria-hidden="true">
+                                            <svg class="icone-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                                <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                                            </svg>
+                                        </span>
                                         Design &bull; Pós em UX/UI
                                     </li>
                                     <li class="detalhe-linha">
-                                        <img src="assets/icones/graduacao.svg" class="icone-inline" alt="" aria-hidden="true">
+                                        <span class="detalhe-icone-chip" aria-hidden="true">
+                                            <svg class="icone-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                                <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                                            </svg>
+                                        </span>
                                         UCSAL &bull; Eng. de Software
                                     </li>
                                     <li class="detalhe-linha">
-                                        <img src="assets/icones/email.svg" class="icone-inline" alt="" aria-hidden="true">
+                                        <span class="detalhe-icone-chip" aria-hidden="true">
+                                            <svg class="icone-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                            </svg>
+                                        </span>
                                         <a href="mailto:biancasantos.dev@email.com" class="detalhe-link" title="Enviar e-mail para Bianca Santos">biancasantos.dev@email.com</a>
                                     </li>
                                 </ul>
                             </address>
                         </div>
-                        
-                        <!-- Lista de adesivos -->
+
                         <ul class="adesivos-cluster" aria-hidden="true">
                             <li class="adesivo adesivo-criatividade">
-                                <img src="assets/icones/estrela.svg" class="icone-adesivo-svg" alt="" aria-hidden="true">
+                                <svg class="icone-adesivo-svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2C12.7 7.3 16.7 11.3 22 12C16.7 12.7 12.7 16.7 12 22C11.3 16.7 7.3 12.7 2 12C7.3 11.3 11.3 7.3 12 2Z"></path>
+                                </svg>
                                 CREATIVITY
                             </li>
                             <li class="adesivo adesivo-brand">Brand Design &bull;</li>
@@ -438,11 +450,12 @@
             </div>
         </section>
 
-        <!-- Seção Habilidades -->
         <section id="habilidades" class="card card-habilidades" aria-labelledby="titulo-habilidades">
             <header class="secao-cabecalho">
                 <p class="cabecalho-etiqueta">
-                    <img src="assets/icones/brilho.svg" class="icone-etiqueta-svg" alt="" aria-hidden="true">
+                    <svg class="icone-etiqueta-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C12.7 7.3 16.7 11.3 22 12C16.7 12.7 12.7 16.7 12 22C11.3 16.7 7.3 12.7 2 12C7.3 11.3 11.3 7.3 12 2Z"></path>
+                    </svg>
                     Competências &amp; Stack
                 </p>
                 <h2 id="titulo-habilidades">Habilidades &amp; Tecnologias</h2>
@@ -451,44 +464,99 @@
 
             <ul class="tags-lista" aria-label="Lista de competências técnicas">
                 <li class="tag-habilidade tag-menta">
-                    <img src="assets/icones/ux-ui.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                            <path d="M2 2l7.586 7.586"></path>
+                            <circle cx="11" cy="11" r="2"></circle>
+                        </svg>
+                    </span>
                     UX/UI Design
                 </li>
                 <li class="tag-habilidade tag-lilas">
-                    <img src="assets/icones/java.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                            <line x1="6" x2="6" y1="2" y2="4"></line>
+                            <line x1="10" x2="10" y1="2" y2="4"></line>
+                            <line x1="14" x2="14" y1="2" y2="4"></line>
+                        </svg>
+                    </span>
                     Java &amp; POO
                 </li>
                 <li class="tag-habilidade tag-amarelo">
-                    <img src="assets/icones/javascript.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                        </svg>
+                    </span>
                     JavaScript Moderno
                 </li>
                 <li class="tag-habilidade tag-rosa">
-                    <img src="assets/icones/branding.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path>
+                            <path d="M9 18h6"></path>
+                            <path d="M10 22h4"></path>
+                        </svg>
+                    </span>
                     Branding &amp; Identidade
                 </li>
                 <li class="tag-habilidade tag-azul">
-                    <img src="assets/icones/html5.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </span>
                     HTML5 Semântico
                 </li>
                 <li class="tag-habilidade tag-laranja">
-                    <img src="assets/icones/css3.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="13.5" cy="6.5" r=".6" fill="currentColor"></circle>
+                            <circle cx="17.5" cy="10.5" r=".6" fill="currentColor"></circle>
+                            <circle cx="8.5" cy="7.5" r=".6" fill="currentColor"></circle>
+                            <circle cx="6.5" cy="12.5" r=".6" fill="currentColor"></circle>
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.5-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-5.5-4.5-8.6-10-8.6z"></path>
+                        </svg>
+                    </span>
                     CSS3 &amp; Responsividade
                 </li>
                 <li class="tag-habilidade tag-menta">
-                    <img src="assets/icones/design-system.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </span>
                     Design System
                 </li>
                 <li class="tag-habilidade tag-lilas">
-                    <img src="assets/icones/mobile.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+                            <path d="M12 18h.01"></path>
+                        </svg>
+                    </span>
                     Mobile First
                 </li>
                 <li class="tag-habilidade tag-azul">
-                    <img src="assets/icones/git.svg" class="tag-icone-svg" alt="" aria-hidden="true">
+                    <span class="tag-icone-chip" aria-hidden="true">
+                        <svg class="tag-icone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="6" x2="6" y1="3" y2="15"></line>
+                            <circle cx="18" cy="6" r="3"></circle>
+                            <circle cx="6" cy="18" r="3"></circle>
+                            <path d="M18 9a9 9 0 0 1-9 9"></path>
+                        </svg>
+                    </span>
                     Git &amp; GitHub
                 </li>
             </ul>
 
-            <!-- Mini cartões de destaque com dl, dt, dd -->
             <dl class="stats-grid" aria-label="Destaques acadêmicos e práticos">
                 <div class="stat-box stat-amarelo">
                     <dt class="stat-numero" id="statProjetosNumero" data-target="5">+5</dt>
@@ -505,20 +573,18 @@
             </dl>
         </section>
 
-        <!-- Seção Projetos em destaque (carregados dinamicamente via fetch + projetos.json) -->
         <section id="projetos-destaque" class="card card-projetos" aria-labelledby="titulo-projetos">
-            <header class="secao-cabecalho secao-cabecalho-projetos">
-                <div>
-                    <p class="cabecalho-etiqueta">
-                        <img src="assets/icones/brilho.svg" class="icone-etiqueta-svg" alt="" aria-hidden="true">
-                        Portfólio de Trabalhos
-                    </p>
-                    <h2 id="titulo-projetos">Projetos em Destaque</h2>
-                    <p class="secao-subtitulo">Soluções reais, acadêmicas e autorais integradas ao GitHub</p>
-                </div>
+            <header class="secao-cabecalho">
+                <p class="cabecalho-etiqueta">
+                    <svg class="icone-etiqueta-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C12.7 7.3 16.7 11.3 22 12C16.7 12.7 12.7 16.7 12 22C11.3 16.7 7.3 12.7 2 12C7.3 11.3 11.3 7.3 12 2Z"></path>
+                    </svg>
+                    Portfólio de Trabalhos
+                </p>
+                <h2 id="titulo-projetos">Projetos em Destaque</h2>
+                <p class="secao-subtitulo">Soluções reais, acadêmicas e autorais integradas ao GitHub</p>
             </header>
 
-            <!-- Barra de filtros interativos por categoria -->
             <div id="filtrosProjetos" class="filtros-projetos" role="toolbar" aria-label="Filtrar projetos por área">
                 <button type="button" class="filtro-pill ativo" data-filtro="todos" aria-pressed="true">Todos</button>
                 <button type="button" class="filtro-pill" data-filtro="web" aria-pressed="false">Web &amp; Branding</button>
@@ -526,14 +592,12 @@
                 <button type="button" class="filtro-pill" data-filtro="java" aria-pressed="false">Java &amp; Full Stack</button>
             </div>
 
-            <!-- Preenchido em tempo de execução pelo script.js -->
             <div id="projetosDestaqueGrid" class="projetos-grid" aria-live="polite">
                 <p id="projetosDestaqueStatus" class="projetos-status">Carregando projetos...</p>
             </div>
         </section>
-        <!-- Seção de contato -->
+
         <section id="contato" class="card card-contato-estilizado" aria-labelledby="titulo-contato">
-            <!-- Furinhos decorativos do bloco de notas -->
             <ul class="caderno-topo-espiral" aria-hidden="true">
                 <li class="furo-caderno"></li>
                 <li class="furo-caderno"></li>
@@ -547,14 +611,16 @@
 
             <header class="secao-cabecalho">
                 <p class="cabecalho-etiqueta">
-                    <img src="assets/icones/email.svg" class="icone-etiqueta-svg" alt="" aria-hidden="true">
+                    <svg class="icone-etiqueta-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
                     Mensagem Direta
                 </p>
                 <h2 id="titulo-contato">Vamos Conversar?</h2>
                 <p class="secao-subtitulo">Tem uma ideia de projeto ou oportunidade? Envie sua mensagem!</p>
             </header>
 
-            <!-- Formulário de contato, validado em script.js e exposto via WebMCP declarativo -->
             <form id="formContato" action="/contato" method="post" toolname="enviar_mensagem_contato" tooldescription="Envia uma solicitação de contato comercial, orçamento de projeto ou oportunidade profissional para Bianca Santos (Engenharia de Software e UX/UI Design)." novalidate>
 
                 <fieldset class="bloco-formulario">
@@ -564,14 +630,12 @@
                         <div class="form-grupo">
                             <label for="nome">Nome completo: <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr></label>
                             <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required aria-required="true" aria-describedby="erroNome" autocomplete="name" toolparamdescription="Nome completo do remetente (mínimo de 3 caracteres).">
-                            <!-- Mensagem de erro -->
                             <small id="erroNome" class="mensagem-erro" aria-live="polite"></small>
                         </div>
 
                         <div class="form-grupo">
                             <label for="email">E-mail: <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr></label>
                             <input type="email" id="email" name="email" placeholder="exemplo@email.com" required aria-required="true" aria-describedby="erroEmail" autocomplete="email" toolparamdescription="Endereço de e-mail válido para resposta.">
-                            <!-- Mensagem de erro -->
                             <small id="erroEmail" class="mensagem-erro" aria-live="polite"></small>
                         </div>
                     </div>
@@ -622,7 +686,6 @@
                             <span id="contadorMensagem" class="contador-caracteres" aria-live="polite">0 / mín. 10</span>
                         </div>
                         <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva brevemente sua mensagem (mínimo de 10 caracteres úteis)..." required aria-required="true" aria-describedby="erroMensagem" toolparamdescription="Descrição detalhada da solicitação, projeto ou oportunidade (mínimo de 10 caracteres)."></textarea>
-                        <!-- Mensagem de erro -->
                         <small id="erroMensagem" class="mensagem-erro" aria-live="polite"></small>
                     </div>
                 </fieldset>
@@ -653,25 +716,24 @@
                             <input type="checkbox" id="aceite" name="aceite" required aria-required="true" aria-describedby="erroAceite" toolparamdescription="Confirmação de concordância com os Termos de Uso e Política de Privacidade.">
                             <span class="checkbox-texto">Aceito receber o retorno do contato conforme os <a href="pages/terms.html">Termos de Uso</a> e a <a href="pages/privacy.html">Política de Privacidade</a>. <abbr class="obrigatorio" title="Obrigatório" aria-hidden="true">*</abbr></span>
                         </label>
-                        <!-- Mensagem de erro -->
                         <small id="erroAceite" class="mensagem-erro" aria-live="polite"></small>
                     </div>
                 </fieldset>
 
-                <!-- Feedback geral do envio -->
                 <div id="mensagemFeedback" class="mensagem-feedback" role="alert" aria-live="polite"></div>
 
                 <div class="form-acoes">
                     <button type="submit" id="btnEnviar" class="btn-primario">
                         Enviar mensagem
-                        <img src="assets/icones/brilho.svg" class="icone-btn-svg" alt="" aria-hidden="true">
+                        <svg class="icone-btn-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 2C12.7 7.3 16.7 11.3 22 12C16.7 12.7 12.7 16.7 12 22C11.3 16.7 7.3 12.7 2 12C7.3 11.3 11.3 7.3 12 2Z"></path>
+                        </svg>
                     </button>
                 </div>
             </form>
         </section>
     </main>
 
-    <!-- Rodapé -->
     <footer class="footer-portfolio">
         <div class="container footer-content">
             <p class="footer-topo">
@@ -687,18 +749,23 @@
             </nav>
             <nav class="footer-links" aria-label="Redes sociais e repositórios">
                 <a href="https://github.com/biancasantos-dev" target="_blank" rel="noopener noreferrer" class="footer-link">
-                    <svg width="15" height="15" viewBox="0 0 512 499.368" fill="currentColor" class="icone-inline" aria-hidden="true">
-                        <path fill-rule="nonzero" d="M256.003 0C114.555 0 0 114.555 0 256.003c0 113.286 73.28 208.961 175.038 242.865 12.796 2.247 17.586-5.433 17.586-12.153 0-6.077-.309-26.225-.309-47.686-64.313 11.844-80.941-15.674-86.058-30.055-2.896-7.37-15.359-30.1-26.269-36.177-8.948-4.808-21.752-16.652-.31-16.961 20.168-.309 34.574 18.564 39.382 26.244 23.038 38.732 59.839 27.828 74.555 21.101 2.227-16.627 8.947-27.828 16.318-34.239-56.968-6.386-116.467-28.471-116.467-126.399 0-27.827 9.907-50.866 26.225-68.787-2.562-6.41-11.51-32.655 2.562-67.853 0 0 21.436-6.72 70.409 26.244 20.483-5.767 42.227-8.638 63.998-8.638 21.751 0 43.52 2.896 63.997 8.638 48.973-33.279 70.39-26.244 70.39-26.244 14.09 35.192 5.117 61.443 2.562 67.853 16.318 17.921 26.244 40.625 26.244 68.787 0 98.237-59.84 119.988-116.801 126.399 9.282 8.014 17.277 23.373 17.277 47.371 0 34.238-.309 61.751-.309 70.389 0 6.721 4.808 14.735 17.586 12.179C438.739 464.964 512 368.955 512 256.003 512 114.555 397.445 0 256.003 0z"/>
+                    <svg class="icone-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
                     </svg>
                     GitHub
                 </a>
                 <a href="https://www.linkedin.com/in/bianca-santos-408825123/" target="_blank" rel="noopener noreferrer" class="footer-link">
-                    <img src="assets/icones/seta-diagonal.svg" class="icone-inline" alt="" aria-hidden="true">
+                    <svg class="icone-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
                     LinkedIn
                 </a>
             </nav>
             <p class="footer-sub">
-                Salvador, BA &copy; <time datetime="2026">2026</time> &bull; Desenvolvido com HTML5 Semântico, CSS3 &amp; JavaScript
+                Salvador, BA &copy; <time datetime="2026">2026</time> &bull; Desenvolvido por Bianca Santos
             </p>
         </div>
     </footer>

@@ -1,7 +1,5 @@
-console.log("Portfólio carregado com sucesso!");
-
-// Resolve caminhos a partir da raiz do projeto, funcionando tanto em / quanto em /pages/
 const SCRIPT_ORIGEM = typeof document !== "undefined" && document.currentScript ? document.currentScript.src : "";
+
 function resolverCaminhoRaiz(caminhoRelativo) {
     if (SCRIPT_ORIGEM && typeof URL !== "undefined") {
         try {
@@ -13,26 +11,24 @@ function resolverCaminhoRaiz(caminhoRelativo) {
     return caminhoRelativo;
 }
 
-/* PARTE 1 — Projetos em destaque, carregados via fetch() + JSON */
+/* Catálogo e filtragem de projetos */
 const projetosDestaqueGrid = document.querySelector("#projetosDestaqueGrid");
+const filtrosProjetosContainer = document.querySelector("#filtrosProjetos");
+let catalogoProjetos = [];
 
-// Cria o card de um projeto 
 function criarCardProjeto(projeto, indice = 0) {
     const artigo = document.createElement("article");
     artigo.className = "projeto-card projeto-card-animado";
     artigo.style.setProperty("--card-delay", `${indice * 70}ms`);
 
-    // Vitrine com classe de fundo personalizada
     const vitrine = document.createElement("div");
     vitrine.className = `projeto-vitrine ${projeto.classeVitrine || "vitrine-destaque"}`;
 
-    // Tag de categoria no topo
     const tagCategoria = document.createElement("span");
     tagCategoria.className = "projeto-categoria-tag";
     tagCategoria.textContent = projeto.categoria || "Projeto";
     vitrine.appendChild(tagCategoria);
 
-    // Logo do projeto
     if (projeto.imagem) {
         const img = document.createElement("img");
         img.src = resolverCaminhoRaiz(projeto.imagem);
@@ -45,7 +41,6 @@ function criarCardProjeto(projeto, indice = 0) {
     const corpo = document.createElement("div");
     corpo.className = "projeto-corpo";
 
-    // Tags técnicas individuais (.tag-tecnica)
     const tagsTecnicas = document.createElement("div");
     tagsTecnicas.className = "projeto-tags-tecnicas";
     if (projeto.tecnologia) {
@@ -71,7 +66,6 @@ function criarCardProjeto(projeto, indice = 0) {
     corpo.appendChild(titulo);
     corpo.appendChild(descricao);
 
-    // Botão "Ver projeto", só exibido quando há um link válido
     if (projeto.link && projeto.link !== "#") {
         const rodape = document.createElement("div");
         rodape.className = "projeto-rodape";
@@ -84,8 +78,11 @@ function criarCardProjeto(projeto, indice = 0) {
         botao.title = `Acessar ${projeto.titulo}`;
         botao.innerHTML = `
             <span class="btn-texto">${projeto.textoBotao || "Ver projeto"}</span>
-            <span class="btn-icone-wrapper">
-                <img src="${resolverCaminhoRaiz("assets/icones/seta-direita.svg")}" class="icone-btn-seta" alt="" aria-hidden="true">
+            <span class="btn-icone-wrapper" aria-hidden="true">
+                <svg class="icone-btn-seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                </svg>
             </span>
         `;
 
@@ -97,9 +94,6 @@ function criarCardProjeto(projeto, indice = 0) {
     artigo.appendChild(corpo);
     return artigo;
 }
-
-let catalogoProjetos = [];
-const filtrosProjetosContainer = document.querySelector("#filtrosProjetos");
 
 function renderizarProjetos(filtroGrupo = "todos") {
     if (!projetosDestaqueGrid) return;
@@ -125,8 +119,7 @@ function renderizarProjetos(filtroGrupo = "todos") {
 function atualizarContadoresFiltros() {
     if (!filtrosProjetosContainer || catalogoProjetos.length === 0) return;
 
-    const botoes = filtrosProjetosContainer.querySelectorAll(".filtro-pill");
-    botoes.forEach((botao) => {
+    filtrosProjetosContainer.querySelectorAll(".filtro-pill").forEach((botao) => {
         const grupo = botao.dataset.filtro || "todos";
         const total =
             grupo === "todos"
@@ -185,20 +178,16 @@ if (projetosDestaqueGrid) {
         });
 }
 
-// Elementos do formulário
+/* Validação e envio do formulário de contato */
 const formContato = document.querySelector("#formContato");
 const inputNome = document.querySelector("#nome");
 const inputEmail = document.querySelector("#email");
 const textareaMensagem = document.querySelector("#mensagem");
 const checkboxAceite = document.querySelector("#aceite");
-
-// Elementos de mensagem de erro (um por campo)
 const erroNome = document.querySelector("#erroNome");
 const erroEmail = document.querySelector("#erroEmail");
 const erroMensagem = document.querySelector("#erroMensagem");
 const erroAceite = document.querySelector("#erroAceite");
-
-// Feedback geral (sucesso ou falha)
 const mensagemFeedback = document.querySelector("#mensagemFeedback");
 const contadorMensagem = document.querySelector("#contadorMensagem");
 
@@ -214,7 +203,6 @@ function atualizarContadorMensagem() {
     }
 }
 
-// Nome: obrigatório, mínimo 3 caracteres (sem contar espaços nas pontas)
 function validarNome() {
     const valor = inputNome.value.trim();
 
@@ -232,7 +220,6 @@ function validarNome() {
     return false;
 }
 
-// E-mail: obrigatório, precisa conter "@" e "."
 function validarEmail() {
     const valor = inputEmail.value.trim();
     const formatoValido = valor.includes("@") && valor.includes(".");
@@ -251,7 +238,6 @@ function validarEmail() {
     return false;
 }
 
-// Mensagem: mínimo 10 caracteres úteis
 function validarMensagem() {
     const valor = textareaMensagem.value.trim();
 
@@ -266,7 +252,6 @@ function validarMensagem() {
     return true;
 }
 
-// Aceite: checkbox precisa estar marcado
 function validarAceite() {
     if (!checkboxAceite.checked) {
         erroAceite.textContent = "Você deve concordar com os termos para continuar.";
@@ -279,7 +264,6 @@ function validarAceite() {
     return true;
 }
 
-// Limpa erros e destaques de todos os campos (usado após envio com sucesso)
 function limparDestaquesEErros() {
     [erroNome, erroEmail, erroMensagem, erroAceite].forEach((el) => (el.textContent = ""));
     [inputNome, inputEmail, textareaMensagem, checkboxAceite].forEach((el) =>
@@ -287,64 +271,23 @@ function limparDestaquesEErros() {
     );
 }
 
-/*  PARTE 2 — Do formulário para os dados (objeto -> JSON -> envio simulado)
- */
-
-// Desafio extra: envia os dados via fetch() com POST para uma API de testes
-function enviarParaApiDeTestes(dadosJSON) {
-
-    fetch("https://jsonplaceholder.typicode.com/posts", {
-        method: "POST",
-        headers: {
-            "Content-Type": "application/json"
-        },
-        body: dadosJSON
-    })
-        .then((resposta) => resposta.json())
-        .then((resultado) => {
-            console.log("Resposta da API de testes:", resultado);
-        })
-        .catch((erro) => {
-            console.error("Erro ao enviar para a API de testes:", erro);
-        });
-}
-
-// Envio do formulário: valida tudo antes de preparar e "enviar" os dados
 if (formContato && inputNome && inputEmail && textareaMensagem && checkboxAceite) {
     formContato.addEventListener("submit", function (event) {
-        // impede o recarregamento automático da página
         event.preventDefault();
 
-        // executa as validações já desenvolvidas
-        const nomeValido = validarNome();
-        const emailValido = validarEmail();
-        const mensagemValida = validarMensagem();
-        const aceiteValido = validarAceite();
-
-        const formularioValido = nomeValido && emailValido && mensagemValida && aceiteValido;
+        const formularioValido = [
+            validarNome(),
+            validarEmail(),
+            validarMensagem(),
+            validarAceite()
+        ].every(Boolean);
 
         if (!formularioValido) {
             mensagemFeedback.textContent = "Por favor, corrija os campos destacados antes de enviar.";
             mensagemFeedback.className = "mensagem-feedback erro-geral";
-
-            console.log("O formulário contém erros que precisam ser corrigidos.");
             return;
         }
 
-        // junta os dados válidos em um objeto JavaScript
-        const dados = {
-            nome: inputNome.value.trim(),
-            email: inputEmail.value.trim(),
-            mensagem: textareaMensagem.value.trim()
-        };
-
-        // convertendo para json
-        const dadosJSON = JSON.stringify(dados);
-
-        // mostrando no console(json)
-        console.log("JSON preparado para envio:", dadosJSON);
-
-        // mostrando na interface
         mensagemFeedback.textContent = "Enviando mensagem...";
         mensagemFeedback.className = "mensagem-feedback enviando";
 
@@ -353,9 +296,7 @@ if (formContato && inputNome && inputEmail && textareaMensagem && checkboxAceite
             botaoEnviar.disabled = true;
         }
 
-        // Simulação do tempo de resposta de um servidor
         setTimeout(() => {
-            // finaliza apresentando uma mensagem de sucesso para o usuário
             mensagemFeedback.textContent = "Mensagem enviada com sucesso!";
             mensagemFeedback.className = "mensagem-feedback sucesso";
 
@@ -366,15 +307,9 @@ if (formContato && inputNome && inputEmail && textareaMensagem && checkboxAceite
             formContato.reset();
             limparDestaquesEErros();
             atualizarContadorMensagem();
-
-            console.log("Formulário validado e enviado (simulação) com sucesso!");
         }, 1200);
-
-        // desafio extra: envio real (POST) para uma API de testes
-        enviarParaApiDeTestes(dadosJSON);
     });
 
-    // Validação em tempo real, enquanto o usuário digita/corrige (desafio adicional)
     inputNome.addEventListener("input", validarNome);
     inputEmail.addEventListener("input", validarEmail);
     textareaMensagem.addEventListener("input", () => {
@@ -384,9 +319,8 @@ if (formContato && inputNome && inputEmail && textareaMensagem && checkboxAceite
     checkboxAceite.addEventListener("change", validarAceite);
 }
 
-/* PARTE 2.5 — Micro-interações, Scroll Reveal, Progresso de Leitura e Sync GitHub */
+/* Progresso de leitura, Scroll Reveal, contador animado e parallax */
 function inicializarExperienciaVisual() {
-    // 1. Barra de progresso de leitura no topo
     const barraProgresso = document.querySelector("#barraProgressoLeitura");
     if (barraProgresso && typeof window !== "undefined") {
         const atualizarProgresso = () => {
@@ -399,7 +333,6 @@ function inicializarExperienciaVisual() {
         atualizarProgresso();
     }
 
-    // 2. Scroll Reveal suave nas seções e badges
     if (typeof IntersectionObserver !== "undefined" && typeof document.querySelectorAll === "function") {
         const elementosReveal = document.querySelectorAll(".card, .tag-habilidade, .stat-box");
         const observador = new IntersectionObserver(
@@ -423,7 +356,6 @@ function inicializarExperienciaVisual() {
         });
     }
 
-    // 3. Contador animado de projetos sincronizado com GitHub API (com cache de sessão)
     const statProjetosEl = document.querySelector("#statProjetosNumero");
     if (statProjetosEl) {
         const animarNumero = (alvo) => {
@@ -463,7 +395,6 @@ function inicializarExperienciaVisual() {
         }
     }
 
-    // 4. Parallax sutil nos balões do hero em dispositivos com mouse
     const heroHeader = document.querySelector(".hero-header");
     const baloes = typeof document.querySelectorAll === "function" ? document.querySelectorAll(".baloes-flutuantes .balao") : [];
     if (
@@ -494,22 +425,7 @@ function inicializarExperienciaVisual() {
 
 inicializarExperienciaVisual();
 
-// Interações extras do Portfólio (cards de projeto)
-const btnProjetoCuida = document.querySelector("#btnProjetoCuida");
-if (btnProjetoCuida) {
-    btnProjetoCuida.addEventListener("click", () => {
-        console.log("Visualizando detalhes do projeto Cuida+!");
-    });
-}
-
-const btnOlivia = document.querySelector("#btnOlivia");
-if (btnOlivia) {
-    btnOlivia.addEventListener("click", () => {
-        console.log("Visualizando detalhes do projeto Olivia Uviplais!");
-    });
-}
-
-/* PARTE 3 — WebMCP: Exposição de ferramentas para agentes no navegador */
+/* WebMCP: Ferramentas para agentes no navegador */
 function obterContextoWebMCP() {
     if (typeof navigator !== "undefined" && navigator.modelContext && typeof navigator.modelContext.registerTool === "function") {
         return navigator.modelContext;
@@ -522,9 +438,7 @@ function obterContextoWebMCP() {
 
 function registrarFerramentasWebMCP() {
     const modelContext = obterContextoWebMCP();
-    if (!modelContext) {
-        return;
-    }
+    if (!modelContext) return;
 
     const ferramentas = [
         {
@@ -646,6 +560,7 @@ function registrarFerramentasWebMCP() {
                 if (typeof params.nome === "string") inputNome.value = params.nome;
                 if (typeof params.email === "string") inputEmail.value = params.email;
                 if (typeof params.mensagem === "string") textareaMensagem.value = params.mensagem;
+                atualizarContadorMensagem();
 
                 const selectServico = document.querySelector("#servico");
                 if (selectServico && typeof params.servico === "string") {
